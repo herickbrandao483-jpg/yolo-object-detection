@@ -28,6 +28,13 @@ from .filtros import (
     mais_confiantes_n,
     maiores_n,
 )
+from .rastreio import (
+    RastreadorIoU,
+    Trilha,
+    associar_gulosamente,
+    iou,
+    iou_deteccoes,
+)
 from .zonas import (
     ContagemZona,
     Zona,
@@ -52,4 +59,5 @@ __all__ = [
     "mais_confiantes_n", "maiores_n",
     "ContagemZona", "Zona", "area_poligono", "contar_por_zona", "fora_de_todas",
     "parse_zona", "ponto_em_poligono", "retangulo",
+    "RastreadorIoU", "Trilha", "associar_gulosamente", "iou", "iou_deteccoes",
 ]
