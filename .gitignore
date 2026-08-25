@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Artefatos de modelo e dados gerados
+*.joblib
+*.pkl
+*.faiss
+models/
+outputs/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Pesos do YOLO — baixados na primeira execução, nunca versionados
+*.pt
+*.onnx
+*.engine
+pesos/
+runs/
+
+# Mídia de exemplo e saídas geradas
+exemplos/*.jpg
+exemplos/*.jpeg
+exemplos/*.png
+exemplos/*.mp4
+saidas/
+*.mp4
+!exemplos/preparar.py

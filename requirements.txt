@@ -1,0 +1,11 @@
+# Dependências verificadas neste ambiente (Python 3.11).
+# ATENÇÃO: `ultralytics` é AGPL-3.0. Veja a seção "Licença" do README antes de
+# usar isto dentro de um produto fechado.
+
+ultralytics>=8.3,<9      # testado com 8.4.127 (traz torch, torchvision e opencv)
+opencv-python>=4.8       # testado com 4.13.0.92 — leitura/gravação de vídeo e desenho
+numpy>=1.24              # testado com 2.4.4
+tqdm>=4.65               # testado com 4.70.0 — barra de progresso
+
+# desenvolvimento
+pytest>=7.4              # testado com 9.1.1
